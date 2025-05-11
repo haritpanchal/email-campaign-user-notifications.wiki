@@ -1,10 +1,10 @@
 
 **Block List**
-1. Seth's Pick
+1. HQ Seth's Pick
  
 
 --------
-# Seth's Pick
+# HQ Seth's Pick
 
 The **Seth's Pick**  block is a custom Gutenberg block designed for the **Hoops HQ**  website to showcase expert picks and analysis for basketball matches. It allows editors to display detailed information about a specific game along with Seth’s expert pick and insights.
 
