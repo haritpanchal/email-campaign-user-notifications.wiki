@@ -74,17 +74,11 @@ The **Picks from Last Week**  block is a custom Gutenberg block for the **Hoops 
         
     -   Optionally include each author's name, selected team, and result.
         
--   **Layout Options**
-    
-    -   Display picks in a list, grid, or card format to match page design.
-        
--   **Color Settings**
-    
-    -   Customize block background, border, and text colors for branding or section emphasis.
-        
+### Usage
+This block is intended to display the previous week’s picks from Seth and multiple authors. It is ideal for use in weekly recap sections, allowing readers to review expert predictions and their outcomes in a structured, easy-to-digest format.
 
 ### Screenshots
 
-1.  **Backend View – Block Editor Interface**  
+1.  **Backend View – [Block Editor Interface](https://tinyurl.com/24x382rj)**
     
-2.  **Frontend View – Published Block on Website**
+2.  **Frontend View – [Published Block on Website](https://tinyurl.com/2bx3beg8)**
