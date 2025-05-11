@@ -1,6 +1,7 @@
 
 **Block List**
 1. HQ Seth's Pick
+2. HQ Picks from Last Week
  
 
 --------
@@ -54,3 +55,36 @@ This block is intended to be used in match previews or expert analysis pages to 
 1.  **Backend View – [Block Editor Interface](https://tinyurl.com/247k5c96)**  
     
 2.  **Frontend View – [Published Block on Website](https://tinyurl.com/2c6ccnzc)**
+
+# HQ Picks from Last Week
+
+The **Picks from Last Week**  block is a custom Gutenberg block for the **Hoops HQ**  website that highlights expert predictions made in the previous week. It serves as a recap of Seth's and other authors' picks for past games, allowing readers to see how predictions performed.
+
+### Features
+
+-   **Seth's Pick from Last Week**
+    
+    -   Display Seth’s prediction(s) for games played during the previous week.
+        
+    -   Include results or outcome indicators (e.g. correct/incorrect, W/L).
+        
+-   **Multiple Authors’ Picks**
+    
+    -   Add and showcase picks made by other authors from last week.
+        
+    -   Optionally include each author's name, selected team, and result.
+        
+-   **Layout Options**
+    
+    -   Display picks in a list, grid, or card format to match page design.
+        
+-   **Color Settings**
+    
+    -   Customize block background, border, and text colors for branding or section emphasis.
+        
+
+### Screenshots
+
+1.  **Backend View – Block Editor Interface**  
+    
+2.  **Frontend View – Published Block on Website**
